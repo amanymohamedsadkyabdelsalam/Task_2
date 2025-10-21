@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Know Your Country</title>
+    <style>
+        /* Smooth Scroll */
+        html {
+            scroll-behavior: smooth;
+        }
+
+        /* Navbar Styles */
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f8f8ff;
+            margin: 0;
+            line-height: 1.6;
+        }
+
+        nav {
+            position: sticky;
+            top: 0;
+            background-color: #4b0082;
+            color: white;
+            padding: 10px 0;
+            z-index: 1000;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            margin: 0;
+            padding: 0;
+        }
+
+        nav ul li {
+            margin: 0 20px;
+        }
+
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            font-size: 18px;
+            transition: color 0.3s;
+        }
+
+        nav ul li a:hover {
+            color: gold;
+        }
+
+        /* Page Styles */
+        h1 {
+            text-align: center;
+            color: #4b0082;
+            margin-top: 20px;
+        }
+
+        div.section {
+            background-color: #ffffff;
+            border: 2px solid #dcdcdc;
+            border-radius: 12px;
+            padding: 20px;
+            margin: 20px auto;
+            max-width: 1000px;
+            box-shadow: 2px 2px 10px rgba(0,0,0,0.1);
+        }
+
+        img {
+            display: block;
+            margin: 0 auto;
+            max-width: 80%;
+            height: auto;
+            border-radius: 10px;
+        }
+
+        p {
+            text-align: justify;
+            margin-top: 15px;
+        }
+
+        hr {
+            border: 1px solid #ccc;
+        }
+
+        strong {
+            color: #483d8b;
+        }
+
+        .more {
+            display: block;
+            margin: 30px auto;
+            padding: 15px 45px;
+            font-size: 22px;
+            font-weight: bold;
+            background: linear-gradient(135deg, gold, goldenrod);
+            color: white;
+            border: none;
+            border-radius: 12px;
+            cursor: pointer;
+            box-shadow: 0 4px 15px rgba(218, 165, 32, 0.4);
+            transition: all 0.3s ease;
+        }
+
+        .more:hover {
+            background: linear-gradient(135deg, #ffd700, #b8860b);
+            transform: scale(1.05);
+            box-shadow: 0 6px 25px rgba(184, 134, 11, 0.6);
+        }
+
+        table {
+            width: 80%;
+            margin: auto;
+            text-align: center;
+            border-collapse: collapse;
+            font-size: 18px;
+        }
+
+        table, th, td {
+            border: 1px solid #dcdcdc;
+        }
+
+        thead {
+            background-color: rgb(173, 14, 126);
+            color: white;
+        }
+
+        tbody tr:nth-child(even) {
+            background-color: #f2f2f2;
+        }
+
+        @media screen and (max-width: 768px) {
+            img, iframe {
+                width: 100%;
+            }
+            table {
+                font-size: 16px;
+            }
+            iframe {
+                height: 250px;
+            }
+            nav ul {
+                flex-direction: column;
+            }
+            nav ul li {
+                margin: 10px 0;
+            }
+        }
+
+        iframe {
+            display: block;
+            margin: 20px auto;
+            width: 80%;
+            height: 450px;
+            border-radius: 10px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav>
+        <ul>
+            <li><a href="#about">About</a></li>
+            <li><a href="#nile">Nile</a></li>
+            <li><a href="#historical">Historical Places</a></li>
+            <li><a href="#food">Food</a></li>
+            <li><a href="#admin">Administrative Divisions</a></li>
+        </ul>
+    </nav>
+
+    <h1>Minya Governorate</h1>
+
+    <!-- About Section -->
+    <div id="about" class="section">
+        <img src="minia.jpg" alt="Minya Photo">
+        <p>
+            <strong>Minya Governorate</strong> is one of the most important regions in Upper Egypt.<br> 
+            It is located in the middle of the country, stretching along both banks of the Nile River.<br>
+            The capital of the governorate is <strong>Minya City</strong>, often called “The Bride of Upper Egypt” for its beauty and vibrant culture.<br>
+            <strong>Minya</strong> has a population of around six million people, most of whom live in villages along the Nile.<br>
+            The governorate is known for its fertile lands, educational institutions such as <strong>Minya University</strong>, 
+            and its growing industries including cement, food production, and agriculture.<br>
+        </p>
+        <div style="text-align:center; margin:20px 0;">
+            <iframe 
+                src="https://www.youtube.com/embed/GaAGYaoFDn0" 
+                title="Minya Governorate Video" 
+                frameborder="0" 
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                allowfullscreen>
+            </iframe>
+        </div>
+    </div>
+
+    <hr>
+
+    <!-- Nile Section -->
+    <div id="nile" class="section">
+        <img src="nile.jpg" alt="Nile Photo">
+        <p>
+            <strong>The Nile River</strong> plays a vital role in the life of Minya Governorate.<br>
+            It provides water for agriculture, transportation, and daily use.<br>
+            Most of the population lives near the Nile because it makes the soil fertile and suitable for growing crops like wheat, corn, and sugarcane.<br>
+            The river also adds beauty to the city, especially along <strong>Minya’s Corniche</strong>, where people enjoy walking and relaxing by the water.<br>
+            The Nile has shaped Minya’s history, culture, and economy for thousands of years.<br>
+        </p>
+    </div>
+
+    <hr>
+
+    <!-- Historical Places Section -->
+    <div id="historical" class="section">
+        <img src="minia a.jpg" alt="Minya Historical Sites">
+        <p>
+            Minya is rich in history and full of archaeological treasures.<br>
+            One of the most famous sites is <strong>Tell el-Amarna</strong>, the ancient capital built by Pharaoh Akhenaten and Queen Nefertiti.<br>
+            <strong>The Beni Hassan Tombs</strong> are another remarkable site, known for their colorful paintings that show ancient Egyptian daily life.<br>
+            In addition, <strong>Tuna el-Gebel</strong> and <strong>Ashmunein</strong> contain Greek and Roman ruins that attract many tourists.<br>
+            Religious sites such as <strong>the Monastery of the Virgin Mary at Gebel el-Tayr</strong> are also important landmarks in the governorate.<br>
+        </p>
+    </div>
+
+    <hr>
+
+    <!-- Food Section -->
+    <div id="food" class="section">
+        <img src="traditional food.jpg" alt="Traditional Food">
+        <p>
+            Food in <strong>Minya Governorate</strong> reflects the simple and rich lifestyle of Upper Egypt.<br>
+            Most dishes are made from natural, local ingredients such as wheat, rice, beans, and vegetables.<br>
+            One of the most popular dishes is <strong>Feteer Meshaltet</strong>, a layered pastry often served with honey or cheese.<br>
+            People in Minya also enjoy <strong>Molokhia, Koshari, and Stuffed Vegetables (Mahshi)</strong>, especially during family gatherings.<br>
+            Traditional meat dishes like <strong>Tagen Lahma</strong> (meat casserole) and <strong>grilled lamb</strong> are common in celebrations.<br>
+            In rural areas, homemade <strong>bread baked in clay ovens</strong> and fresh dairy products are still part of daily life.<br>
+            Food in Minya is not just a meal—it’s a symbol of hospitality and family connection.<br>
+        </p>
+    </div>
+
+    <hr>
+
+    <!-- Administrative Divisions Section -->
+    <div id="admin" class="section">
+        <h2>Administrative Divisions of Minya Governorate</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>Center (Markaz)</th>
+                    <th>Population (Approx.)</th>
+                    <th>Notes</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Maghagha</td>
+                    <td>~400,000</td>
+                    <td>Located in the northern part of the governorate; known for agriculture and trade.</td>
+                </tr>
+                <tr>
+                    <td>Beni Mazar</td>
+                    <td>~500,000</td>
+                    <td>Rich in fertile land; famous for wheat and corn production.</td>
+                </tr>
+                <tr>
+                    <td>Matay</td>
+                    <td>~350,000</td>
+                    <td>Known for education and small industries.</td>
+                </tr>
+                <tr>
+                    <td>Samalut</td>
+                    <td>~450,000</td>
+                    <td>Has historical sites and lies along the Nile River.</td>
+                </tr>
+                <tr>
+                    <td>Minya (Capital)</td>
+                    <td>~700,000</td>
+                    <td>The administrative and cultural center; home to Minya University.</td>
+                </tr>
+                <tr>
+                    <td>Abu Qurqas</td>
+                    <td>~400,000</td>
+                    <td>Known for sugar factories and agricultural lands.</td>
+                </tr>
+                <tr>
+                    <td>Malawi (Mallawi)</td>
+                    <td>~600,000</td>
+                    <td>Contains the famous Ashmunein and Tuna el-Gebel archaeological sites.</td>
+                </tr>
+                <tr>
+                    <td>Deir Mawas</td>
+                    <td>~300,000</td>
+                    <td>Located in the southern part of Minya; rich in history and traditions.</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <button class="more" onclick="window.open('https://en.wikipedia.org/wiki/Minya_Governorate', '_blank')">
+        Read More
+    </button>
+
+</body>
+</html>
